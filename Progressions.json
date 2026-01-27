@@ -1,0 +1,27 @@
+[
+  {
+    "NAME": "Autumn Leaves",
+    "KEY": "Em",
+    "CHORDS": ["Am7", "D7", "Gmaj7", "Cmaj7", "F#m7b5", "B7", "Em", "D7"]
+  },
+  {
+    "NAME": "All The Things You Are",
+    "KEY": "Fm",
+    "CHORDS": ["Fm7", "Bbm7", "Eb7", "Abmaj7", "Dbmaj7", "G7", "Cmaj7", "Bbm7"]
+  },
+  {
+    "NAME": "Hotel California",
+    "KEY": "Bm",
+    "CHORDS": ["Bm", "F#7", "A", "E", "G", "D", "Em", "F#7"]
+  },
+  {
+    "NAME": "Fly Me to the Moon",
+    "KEY": "Am",
+    "CHORDS": ["Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7b5", "E7", "Am7"]
+  },
+  {
+    "NAME": "Let It Be",
+    "KEY": "C",
+    "CHORDS": ["C", "G", "Am", "F", "C", "G", "F", "C"]
+  }
+]
