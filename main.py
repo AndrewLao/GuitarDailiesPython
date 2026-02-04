@@ -1,6 +1,6 @@
 # Exercise 1: Take an 8 chord progression and play chords as close to a given fret as possible, on 3 strings.
 # Repeat 4 times
-
+import random
 # Exercise 2: Take a 4 chord progression and arpeggiate the chord within 4 frets after a given fret, inclusive.
 # Repeat 4 times, alternating upwards and downwards
 
@@ -25,8 +25,13 @@ class ExerciseTypes(Enum):
     EAR_TRAINING = auto()
 
 def main():
-    testExercise = Exercises.getFourTriadsInPlaceExercise()
-    testExercise.startExercise()
+    exercises = [Exercises.getFourTriadsInPlaceExercise(),
+                 Exercises.playTriadsEverywhere(),
+                 Exercises.cagedArpeggios(),
+                 Exercises.doubleStrumArpeggios()]
+    random.shuffle(exercises)
+    for exercise in exercises:
+        exercise.startExercise()
 
 
 main()
